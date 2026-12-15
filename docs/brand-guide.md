@@ -9,7 +9,7 @@ What the brand looks and sounds like today, taken from this repo (`css/styles.cs
   - **Recommended / target:** "Nine Point Labs" everywhere, including the blog title.
 - **Positioning (current home page H1):** "Small, useful software for Linux, and for people who like to write."
 - **Place and founder:** Whitehouse, Texas. Tim Apple.
-- **Product names:** lowercase for CLIs and small tools (omaforge, omasync, fm-cli, autonomix-cli, folderblog); capitalised for apps and services (Repokase, Jubako, Speakeasy, Persistwise). "Bahá’í Reader" keeps the accents and the curly apostrophe.
+- **Product names:** lowercase for CLIs and small tools (omasync, fm-cli, autonomix-cli, folderblog); capitalised for apps and services (Repokase, Jubako, Speakeasy, Persistwise). "Bahá’í Reader" keeps the accents and the curly apostrophe.
 
 ## 2. Logo: the nine-line 9
 
@@ -128,7 +128,6 @@ Dark is the default; light comes from `prefers-color-scheme: light`.
 |---|---|
 | Repokase | `#f38d70` |
 | Jubako | `#e2b65e` |
-| omaforge | `#7aa2f7` |
 | Bahá’í Reader | `#d9ae5b` |
 | Speakeasy | `#e0574f` |
 | omasync | `#f5a524` |
@@ -212,7 +211,7 @@ Taken from live copy on the home page and the blog.
 - Taglines are short and often idiomatic: "Your repos, chef’s choice." · "The back room for your AI agents." · "A folder is a blog." · "Writing that outlasts the platform." · "A simple database for your own computer."
 - Pattern: what it is, who it's for, then what you *don't* have to do. Familiar comparisons help: "Like the old Microsoft Access, without the hard parts."
 - Blog openers are second-person hooks ("You know the feeling…"), with occasional humour (observed elsewhere).
-- Audience: Linux and Omarchy users, terminal people, writers and bloggers, and the World of Warcraft community.
+- Audience: Linux and Omarchy users, terminal people, and writers and bloggers.
 
 ## 7. Do and don't
 
